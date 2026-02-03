@@ -8,6 +8,9 @@ services:
     environment:
       - TZ=${TZ}
     volumes:
-      - ${BASE_DOCKER_DATA_PATH}/syncyomi/config:/config
+      - syncyomi_config:/config
     ports:
       - 8282:8282
+
+volumes:
+  syncyomi_config:
