@@ -1,4 +1,4 @@
-version: "3.9"
+name: syncyomi
 
 services:
   syncyomi:
@@ -8,9 +8,6 @@ services:
     environment:
       - TZ=${TZ}
     volumes:
-      - syncyomi_config:/config
+      - ${PATH_TO_SYNCYOMI_RESOURCES}/config:/config
     ports:
-      - 8282:8282
-
-volumes:
-  syncyomi_config:
+      - "8282:8282"
